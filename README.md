@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm YKLovePython
 
-<!--
-**YKLovePython/YKLovePython** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small local-first tools that solve one annoying thing properly.
 
-Here are some ideas to get you started:
+## halfsize
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Compress any video to an exact size on your own machine. No upload, no account, no quota.
+
+鎶婅棰戝帇鍒版寚瀹氬ぇ灏忥細鏈湴瀹屾垚锛屼笉涓婁紶锛屽苟鐢?VMAF/SSIM 璇佹槑鐢昏川銆?
+- **Repository:** [YKLovePython/halfsize](https://github.com/YKLovePython/halfsize)
+- **Website and guides:** [yklovepython.github.io/halfsize](https://YKLovePython.github.io/halfsize/)
+- **GitHub Action:** [halfsize-action](https://github.com/marketplace/actions/halfsize-compress-video-to-an-exact-size)
+- **npm:** `npx halfsize video.mp4 --to 20mb`
+
+If halfsize saved you a guess, a star on the repository helps the next person find it.
